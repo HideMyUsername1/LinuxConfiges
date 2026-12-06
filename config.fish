@@ -15,10 +15,12 @@ if status is-interactive
     if not set -q TMUX
 	tmux attach -t default || tmux new -s default
     end
-    alias qwen "strata launch --preset 'Qwen_IQ2XS_128K_Free_1664'"
+    
+    #alias qwen "strata launch --preset 'Qwen4-35B-A3B_UD-IQ4_XS_128K_Free_1664'"
     alias opencode='docker compose -f ~/.config/opencode/compose.yaml run --rm opencode'
 end
 
+    #alias qwen "strata launch --preset 'Qwen_IQ2XS_128K_Free_1664'"
     #alias qwen '/home/mrx/ai/llama-b12375/llama-server -m /home/mrx/ai/Qwen3.8-27B-UD-IQ4_XS.gguf -c 65536 --reasoning-effort medium --port 8080 --flash-attn on --cache-type-k q8_0 --cache-type-v q8_0 --parallel 1 -ngl 999 -b 1024 -ub 256 --temp 0.4'
     #alias nqwen 'strata launch --preset "Qwen_Q2_128K_Free_1050"'
     #alias qwen_general '/home/mrx/ai/llama-b12375/llama-server -m /home/mrx/ai/Qwen3.8-27B-UD-IQ4_XS.gguf -c 65536 --reasoning-effort medium --port 8080 --flash-attn on --cache-type-k q8_0 --cache-type-v q8_0'
