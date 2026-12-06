@@ -16,7 +16,7 @@ if status is-interactive
 	tmux attach -t default || tmux new -s default
     end
     
-    #alias qwen "strata launch --preset 'Qwen4-35B-A3B_UD-IQ4_XS_128K_Free_1664'"
+    alias qwen "strata launch --preset 'Qwen4-35B-A3B_UD-IQ4_XS_128K_Free_1664'"
     alias opencode='docker compose -f ~/.config/opencode/compose.yaml run --rm opencode'
 end
 
