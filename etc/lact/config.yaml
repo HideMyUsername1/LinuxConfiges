@@ -1,0 +1,19 @@
+version: 7
+daemon:
+  log_level: info
+  admin_group: wheel
+  disable_clocks_cleanup: false
+apply_settings_timer: 5
+profiles:
+  Undervolt:
+    gpus:
+      1002:744C-1002:0E3B-0000:03:00.0:
+        fan_control_enabled: false
+        pmfw_options:
+          zero_rpm: true
+        power_cap: 291.0
+        performance_level: auto
+        max_core_clock: 2650
+        voltage_offset: -60
+current_profile: Undervolt
+auto_switch_profiles: false
