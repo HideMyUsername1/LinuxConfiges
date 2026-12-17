@@ -14,6 +14,6 @@ profiles:
         power_cap: 291.0
         performance_level: auto
         max_core_clock: 2650
-        voltage_offset: -60
+        voltage_offset: -80
 current_profile: Undervolt
 auto_switch_profiles: false
