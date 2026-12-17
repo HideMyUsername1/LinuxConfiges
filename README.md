@@ -35,6 +35,11 @@ cp ~/.tmux.conf ~/LinuxConfigs/
 # RX 7900 XTX
 https://github.com/ilya-zlobintsev/LACT
 
+
+```bash
+cp ./etc/lact/* /etc/lact/
+```
+
 # Youtube
 https://github.com/FreeTubeApp/FreeTube
 
