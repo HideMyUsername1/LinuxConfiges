@@ -48,3 +48,12 @@ https://github.com/FreeTubeApp/FreeTube
 https://flathub.org/de/apps/io.github.nokse22.high-tide
 ## Audio settings
 https://github.com/HideMyUsername1/SoundBlasterZFix
+
+
+# DNF tips
+
+```bash
+sudo dnf upgrade --refresh && sudo update flatpak
+```
+
+
