@@ -53,7 +53,7 @@ https://github.com/HideMyUsername1/SoundBlasterZFix
 # DNF tips
 
 ```bash
-sudo dnf upgrade --refresh -y && sudo flatpak update
+sudo dnf upgrade --refresh -y && sudo flatpak update -y
 ```
 
 
